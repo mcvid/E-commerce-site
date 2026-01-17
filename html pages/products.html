@@ -1,27 +1,314 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Products | Mcvid Go Cart</title>
-    <link rel="stylesheet" href="/styles/style.css">
-</head>
-<body>
-        <header>
-<div class="header">
+    <link rel="stylesheet" href="/styles/style.css" />
+    <link rel="stylesheet" href="/styles/products.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header">
         <h1 class="logo-text">Mcvid Go Cart</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="products.html">Products</a></li>
-          <li><a href="categories.html">Categories</a></li>
-          <li><a href="Cart.html">Cart</a></li>
-          <li><a href="contact.html">Contact</a></li>
-          <li><a href="about.html">About</a></li>
-        </ul>
-      </nav>
-</div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="Cart.html">Cart</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </nav>
+      </div>
       <hr />
     </header>
-</body>
+    <main>
+      <section class="filter-bar">
+        <div class="filter">
+          <h4>Search For Products</h4>
+          <input type="search" placeholder="Search For Products" />
+
+          <h4>Search By Categories</h4>
+          <select aria-placeholder="Input categories">
+            <option value="Electronics">Electronics</option>
+            <option value="Books">Books</option>
+            <option value="School Supplies">School Supplies</option>
+            <option value="">Clothing</option>
+          </select>
+          <h4>Show Favorites</h4>
+          <input type="checkbox" />
+        </div>
+      </section>
+      <section class="products-display">
+        <div class="product-display-cards">
+          <div class="display-card-detail" id="laptop">
+            <div class="card-image"><img src="/images/top.jpg" alt="" /></div>
+            <hr class="card-hr" />
+            <h3>Student Laptop</h3>
+            <p>Price: <del>$650</del> <strong>$550</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>Limited availability</em></p>
+            <h3 class="prop">Properties</h3>
+            <ul>
+              <li>Wireless</li>
+              <li>Noise cancellation</li>
+              <li>Built-in microphone</li>
+            </ul>
+          </div>
+          <div class="display-card-detail" id="bag">
+            <div class="card-image">
+              <img src="/images/backpack.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+            <h3>College Backpack</h3>
+
+            <p>Price: <del>$60</del> <strong>$45</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>Limited availability</em></p>
+            <h3 class="prop">Properties</h3>
+            <ul>
+              <li>Wireless</li>
+              <li>Noise cancellation</li>
+              <li>Built-in microphone</li>
+            </ul>
+          </div>
+          <div class="display-card-detail" id="calculator">
+            <div class="card-image">
+              <img src="/images/calculator.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+            <h3>Scientific Calculator</h3>
+
+            <p>Price: <del>$60</del> <strong>$45</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>In stock</em></p>
+
+            <p>
+              A reliable calculator designed for mathematics and science
+              students.
+            </p>
+            <h3 class="prop">Properties</h3>
+            <ul>
+              <li>Supports algebra and trigonometry</li>
+              <li>Exam approved</li>
+              <li>Long battery life</li>
+            </ul>
+          </div>
+          <div class="display-card-detail" id="book">
+            <div class="card-image">
+              <img src="/images/book.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+            <h3>HTML & CSS Book</h3>
+            <p>Price: <del>$40</del> <strong>$30</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>Available</em></p>
+
+            <p></p>
+            <h3 class="prop">Properties</h3>
+
+            <ul>
+              <li>Beginner friendly</li>
+              <li>Practical examples</li>
+              <li>Updated edition</li>
+            </ul>
+          </div>
+          <div class="display-card-detail" id="headphones">
+            <div class="card-image">
+              <img src="/images/phone.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+            <h3>Noise-Canceling Headphones</h3>
+            <p>Price: <del>$120</del> <strong>$95</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>Available</em></p>
+
+            <p></p>
+            <h3 class="prop">Properties</h3>
+
+            <ul>
+              <li>Wireless</li>
+              <li>Noise cancellation</li>
+              <li>Built-in microphone</li>
+            </ul>
+          </div>
+         
+          <div class="display-card-detail" id="flash">
+            <div class="card-image">
+              <img src="/images/foh.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+            <h3>USB Flash Drive (64GB)</h3>
+
+            <p>Price: <del>$20</del> <strong>$14</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+
+            <p><em>In stock</em></p>
+            <p>
+              Perfect for storing assignments, presentations, and study
+              materials.
+            </p>
+            <p></p>
+            <h3 class="prop">Properties</h3>
+
+            <ul>
+              <li>64GB storage capacity</li>
+              <li>Fast data transfer</li>
+              <li>Compatible with most devices</li>
+            </ul>
+          </div>
+          <div class="display-card-detail" id="hoodie">
+            <div class="card-image">
+              <img src="/images/hooie.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+
+            <h3 id="hoodie">Student Hoodie</h3>
+
+            <p>Price: <del>$50</del> <strong>$35</strong></p>
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>In stock</em></p>
+            <p>A lightweight t-shirt ideal for everyday campus activities.</p>
+            <p></p>
+            <h3 class="prop">Properties</h3>
+
+            <ul>
+              <li>Breathable fabric</li>
+              <li>Easy to wash</li>
+              <li>Modern student design</li>
+            </ul>
+          </div>
+           <div class="display-card-detail" id="tshirt">
+            <div class="card-image">
+              <img src="/images/t hirt.jpg" alt="" />
+            </div>
+            <hr class="card-hr" />
+
+        <h3>Campus T-Shirt</h3>
+       
+        <p>Price: <del>$25</del> <strong>$18</strong></p>
+    
+            <div class="fav">
+              <h4>Favorite</h4>
+              <input type="checkbox" />
+            </div>
+            <p><em>In stock</em></p>
+            <p>A lightweight t-shirt ideal for everyday campus activities.</p>
+            <p></p>
+            <h3 class="prop">Properties</h3>
+
+            <ul>
+              <li>Breathable fabric</li>
+              <li>Easy to wash</li>
+              <li>Modern student design</li>
+            </ul>
+        </div>
+      </section>
+    </main>
+     <footer>
+      <p>Contact: <a href="tel:+256751371252">Phone</a></p>
+      <p>Email: <a href="mailto:macherinaveed4@gmail.com">Email</a></p>
+      <p>&copy; 2026 Mcvid Go Cart. All rights reserved.</p>
+    </footer>
+  </body>
 </html>
+
+<!-- <div class="image-cards">
+  <div class="card-details">
+    <div class="card-image"><img src="/images/top.jpg" alt=""></div>
+    <hr class="card-hr">
+ <h3>Student Laptop</h3>
+ <p>Price: <del>$650</del> <strong>$550</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+  <div class="card-details">
+    <div class="card-image"><img src="/images/backpack.jpg" alt=""></div>
+    <hr class="card-hr">
+
+        <h3>College Backpack</h3>
+       
+        <p>Price: <del>$60</del> <strong>$45</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+   <div class="card-details">
+    <div class="card-image"><img src="/images/book.jpg" alt=""></div>
+    <hr class="card-hr">
+ <h3>HTML & CSS Book</h3>
+<p>Price: <del>$40</del> <strong>$30</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+  
+   <div class="card-details">
+    <div class="card-image"><img src="/images/calculator.jpg" alt=""></div>
+    <hr class="card-hr">
+        <h3>Scientific Calculator</h3>
+        <p>Price: <del>$25</del> <strong>$18</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+  <div class="card-details">
+    <div class="card-image"><img src="/images/phone.jpg" alt=""></div>
+    <hr class="card-hr">
+       
+        <h3>Noise-Canceling Headphones</h3>
+       
+        <p>Price: <del>$120</del> <strong>$95</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+   <div class="card-details">
+    <div class="card-image"><img src="/images/foh.jpg" alt=""></div>
+    <hr class="card-hr">
+<h3>USB Flash Drive (64GB)</h3>
+      
+        <p>Price: <del>$20</del> <strong>$14</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+     <div class="card-details">
+    <div class="card-image"><img src="/images/Noteboo.jpg" alt=""></div>
+    <hr class="card-hr">
+  <h3>Notebook Set (5 Pack)</h3>
+       
+        <p>Price: <del>$15</del> <strong>$10</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+   <div class="card-details">
+    <div class="card-image"><img src="/images/hooie.jpg" alt=""></div>
+    <hr class="card-hr">
+
+        <h3>Student Hoodie</h3>
+    
+        <p>Price: <del>$50</del> <strong>$35</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+  <div class="card-details">
+    <div class="card-image"><img src="/images/t hirt.jpg" alt=""></div>
+    <hr class="card-hr">
+
+        <h3>Campus T-Shirt</h3>
+       
+        <p>Price: <del>$25</del> <strong>$18</strong></p>
+      <button class="product-btn"><a href="products.html">View Details</a></button>
+  </div>
+ </div> -->
