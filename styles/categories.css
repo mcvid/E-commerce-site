@@ -1,0 +1,50 @@
+.category {
+  margin-top: 10%;
+}
+.category-cards {
+  display: flex;
+  gap: 50px;
+  margin: 95px;
+}
+.category-details {
+  border: solid 1px forestgreen;
+  border-radius: 10px;
+  padding: 10px;
+  width: 350px;
+  justify-content: center;
+  align-items: center;
+  display: grid;
+
+  height: auto;
+  background-color: aliceblue;
+}
+.category-details h3 {
+  color: gold;
+  text-align: center;
+  margin: 4px;
+}
+.category-btn {
+  background-color: gold;
+  padding: 10px;
+  border: none;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: medium;
+}
+.category-btn a {
+  text-decoration: none;
+}
+.category-hr {
+  width: 100%;
+  margin: 2px;
+}
+.category-btn:hover {
+  background-color: orange;
+  padding: 12px;
+  transition: all 0.4s;
+  opacity: 10;
+  margin: auto;
+}
+.category-btn a:hover {
+  color: white;
+}
